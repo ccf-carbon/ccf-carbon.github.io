@@ -1,0 +1,195 @@
+diff --git a/AGENTS.md b/AGENTS.md
+index 1062c79..62d0fbd 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -4,7 +4,7 @@
+ 
+ ## 项目与部署
+ 
+-- 项目使用 Hugo 与仓库内的 PaperMod，生产工作流为 `.github/workflows/hugo.yaml`，版本为 Hugo Extended `0.168.0`。GitHub 仓库为 `ccf-carbon/automotive-carbon-fiber-guide`，默认分支为 `main`。
++- 项目使用 Hugo 与仓库内的 PaperMod，生产工作流为 `.github/workflows/hugo.yaml`，版本为 Hugo Extended `0.168.0`。根站 GitHub 仓库为 `ccf-carbon/ccf-carbon.github.io`，默认分支为 `main`。旧项目地址为 `ccf-carbon/automotive-carbon-fiber-guide`。
+ - 审计以仓库配置、Pages 工作流返回的 base URL 和线上 HTTP 响应为三份独立证据。对 URL、Canonical、重定向、Sitemap 或索引策略的修改须获得对应迁移或发布授权。
+ - 发布前检查源文件和 staged diff。用 `python scripts/check_public_safety.py` 检查索引与 Hugo 输入，用 `python scripts/check_public_safety.py --artifact <build-directory>` 检查干净构建目录。CI 的检查通过后才可上传 Pages artifact。
+ 
+diff --git a/README.md b/README.md
+index a65b8a6..58af805 100644
+--- a/README.md
++++ b/README.md
+@@ -1,6 +1,6 @@
+ # CCF Automotive Carbon Fiber Knowledge Hub
+ 
+-[**Explore the official CCF Knowledge Hub**](https://ccf-carbon.github.io/automotive-carbon-fiber-guide/)
++[**Explore the official CCF Knowledge Hub**](https://ccf-carbon.github.io/)
+ 
+ CCF publishes English technical guides and B2B buying resources for automotive aftermarket brands, wholesalers, distributors, performance shops, importers and e-commerce sellers. Use the guides to compare materials, verify fitment and plan orders. Then bring your shortlist or development brief to CCF for catalog supply, private label or OEM/ODM cooperation.
+ 
+@@ -10,11 +10,11 @@ CCF publishes English technical guides and B2B buying resources for automotive a
+ 
+ | If you need to | Start here |
+ | --- | --- |
+-| Compare dry carbon, wet layup and infusion | [Dry vs. wet carbon fiber](https://ccf-carbon.github.io/automotive-carbon-fiber-guide/posts/dry-vs-wet-carbon-fiber/) |
+-| Understand prepreg layup, tooling, curing and finishing | [How automotive carbon fiber parts are made](https://ccf-carbon.github.io/automotive-carbon-fiber-guide/posts/how-automotive-carbon-fiber-parts-are-made/) |
+-| Verify vehicle compatibility and approve a sample | [Quality control and fitment guides](https://ccf-carbon.github.io/automotive-carbon-fiber-guide/posts/#quality) |
+-| Compare suppliers, order minimums and delivered costs | [B2B sourcing workflow](https://ccf-carbon.github.io/automotive-carbon-fiber-guide/sourcing/) |
+-| Prepare a private-label or custom product brief | [OEM/ODM development guides](https://ccf-carbon.github.io/automotive-carbon-fiber-guide/posts/#development) |
++| Compare dry carbon, wet layup and infusion | [Dry vs. wet carbon fiber](https://ccf-carbon.github.io/posts/dry-vs-wet-carbon-fiber/) |
++| Understand prepreg layup, tooling, curing and finishing | [How automotive carbon fiber parts are made](https://ccf-carbon.github.io/posts/how-automotive-carbon-fiber-parts-are-made/) |
++| Verify vehicle compatibility and approve a sample | [Quality control and fitment guides](https://ccf-carbon.github.io/posts/#quality) |
++| Compare suppliers, order minimums and delivered costs | [B2B sourcing workflow](https://ccf-carbon.github.io/sourcing/) |
++| Prepare a private-label or custom product brief | [OEM/ODM development guides](https://ccf-carbon.github.io/posts/#development) |
+ 
+ ## Source parts or develop a product line with CCF
+ 
+diff --git a/content/posts/about-ccf-automotive-carbon-fiber-manufacturer.md b/content/posts/about-ccf-automotive-carbon-fiber-manufacturer.md
+index 1b7dd65..8bf1296 100644
+--- a/content/posts/about-ccf-automotive-carbon-fiber-manufacturer.md
++++ b/content/posts/about-ccf-automotive-carbon-fiber-manufacturer.md
+@@ -5,7 +5,7 @@ keywords: ["CHUICHUIFENG Carbon Fiber", "CCF carbon fiber", "automotive carbon f
+ date: 2026-10-16
+ draft: false
+ cover:
+-  image: "/automotive-carbon-fiber-guide/images/posts/ccf-dry-carbon-factory-cover.jpg"
++  image: "images/posts/ccf-dry-carbon-factory-cover.jpg"
+   alt: "Workshop technician working on a large molded automotive panel"
+ lastmod: 2026-12-07
+ relatedGuides: ["how-to-find-a-reliable-automotive-carbon-fiber-manufacturer", "how-automotive-carbon-fiber-parts-are-made", "automotive-carbon-fiber-wholesale-guide"]
+diff --git a/content/posts/carbon-fiber-fitment-hidden-cost.md b/content/posts/carbon-fiber-fitment-hidden-cost.md
+index 9c305c7..110fe4b 100644
+--- a/content/posts/carbon-fiber-fitment-hidden-cost.md
++++ b/content/posts/carbon-fiber-fitment-hidden-cost.md
+@@ -5,7 +5,7 @@ keywords: ["carbon fiber fitment", "carbon fiber fitment problems", "body shop l
+ date: 2026-10-11
+ draft: false
+ cover:
+-  image: "/automotive-carbon-fiber-guide/images/posts/carbon-fiber-fitment-cover.jpg"
++  image: "images/posts/carbon-fiber-fitment-cover.jpg"
+   alt: "Technician pouring fluid into an open engine bay"
+ lastmod: 2026-12-07
+ relatedGuides: ["how-automotive-carbon-fiber-fitment-is-tested", "how-to-import-carbon-fiber-car-parts-from-china", "automotive-carbon-fiber-wholesale-guide"]
+diff --git a/content/posts/carbon-fiber-moq-guide.md b/content/posts/carbon-fiber-moq-guide.md
+index 2cac3cb..ac29e84 100644
+--- a/content/posts/carbon-fiber-moq-guide.md
++++ b/content/posts/carbon-fiber-moq-guide.md
+@@ -5,7 +5,7 @@ keywords: ["carbon fiber MOQ", "minimum order quantity carbon fiber", "carbon fi
+ date: 2026-10-09
+ draft: false
+ cover:
+-  image: "/automotive-carbon-fiber-guide/images/posts/carbon-fiber-moq-cover.jpg"
++  image: "images/posts/carbon-fiber-moq-cover.jpg"
+   alt: "Close-up of a glossy woven carbon automotive part"
+ lastmod: 2026-12-07
+ relatedGuides: ["automotive-carbon-fiber-wholesale-guide", "private-label-carbon-fiber-parts-explained", "how-to-choose-a-carbon-fiber-parts-supplier"]
+diff --git a/content/posts/carbon-fiber-parts-bmw-m3-m4-g80-g82.md b/content/posts/carbon-fiber-parts-bmw-m3-m4-g80-g82.md
+index 69287d2..97978e5 100644
+--- a/content/posts/carbon-fiber-parts-bmw-m3-m4-g80-g82.md
++++ b/content/posts/carbon-fiber-parts-bmw-m3-m4-g80-g82.md
+@@ -5,7 +5,7 @@ keywords: ["BMW M3 G80 carbon fiber parts", "BMW M4 G82 carbon fiber", "G80 M3 c
+ date: 2026-10-14
+ draft: false
+ cover:
+-  image: "/automotive-carbon-fiber-guide/images/posts/bmw-m3-m4-carbon-cover.jpg"
++  image: "images/posts/bmw-m3-m4-carbon-cover.jpg"
+   alt: "White BMW sedan driving on a road"
+ lastmod: 2026-12-07
+ relatedGuides: ["bmw-g80-m3-carbon-fiber-parts-guide", "bmw-g82-m4-carbon-fiber-parts-guide", "how-automotive-carbon-fiber-fitment-is-tested"]
+diff --git a/content/posts/carbon-fiber-sample-evaluation.md b/content/posts/carbon-fiber-sample-evaluation.md
+index edf4df3..ccf8a6f 100644
+--- a/content/posts/carbon-fiber-sample-evaluation.md
++++ b/content/posts/carbon-fiber-sample-evaluation.md
+@@ -5,7 +5,7 @@ keywords: ["carbon fiber sample inspection", "carbon fiber sample quality check"
+ date: 2026-10-08
+ draft: false
+ cover:
+-  image: "/automotive-carbon-fiber-guide/images/posts/carbon-fiber-sample-cover.jpg"
++  image: "images/posts/carbon-fiber-sample-cover.jpg"
+   alt: "Close-up of curved surfaces with a dark woven carbon pattern"
+ lastmod: 2026-12-07
+ relatedGuides: ["how-automotive-carbon-fiber-fitment-is-tested", "automotive-carbon-fiber-surface-finishing-guide", "audi-rs6-carbon-fiber-parts-guide"]
+diff --git a/content/posts/dry-vs-wet-carbon-fiber.md b/content/posts/dry-vs-wet-carbon-fiber.md
+index 865335f..25b4939 100644
+--- a/content/posts/dry-vs-wet-carbon-fiber.md
++++ b/content/posts/dry-vs-wet-carbon-fiber.md
+@@ -5,7 +5,7 @@ keywords: ["dry carbon vs wet carbon", "dry carbon fiber", "wet carbon fiber", "
+ date: 2026-10-10
+ draft: false
+ cover:
+-  image: "/automotive-carbon-fiber-guide/images/posts/dry-carbon-prepreg-cover.jpg"
++  image: "images/posts/dry-carbon-prepreg-cover.jpg"
+   alt: "Sports coupe parked in a workshop with other vehicles"
+ lastmod: 2026-12-07
+ relatedGuides: ["prepreg-carbon-fiber-automotive-parts", "how-automotive-carbon-fiber-parts-are-made", "automotive-carbon-fiber-surface-finishing-guide"]
+diff --git a/content/posts/how-to-import-carbon-fiber-car-parts-from-china.md b/content/posts/how-to-import-carbon-fiber-car-parts-from-china.md
+index f54bd8e..527cd70 100644
+--- a/content/posts/how-to-import-carbon-fiber-car-parts-from-china.md
++++ b/content/posts/how-to-import-carbon-fiber-car-parts-from-china.md
+@@ -5,7 +5,7 @@ keywords: ["import carbon fiber car parts", "automotive parts sourcing China", "
+ date: 2026-10-12
+ draft: false
+ cover:
+-  image: "/automotive-carbon-fiber-guide/images/posts/carbon-fiber-import-cover.jpg"
++  image: "images/posts/carbon-fiber-import-cover.jpg"
+   alt: "Stacked shipping containers at a freight terminal"
+ lastmod: 2026-12-07
+ relatedGuides: ["how-to-source-automotive-parts-from-china", "automotive-carbon-fiber-wholesale-guide", "carbon-fiber-fitment-hidden-cost"]
+diff --git a/content/posts/questions-to-ask-carbon-fiber-supplier.md b/content/posts/questions-to-ask-carbon-fiber-supplier.md
+index d71b9cf..ecdc913 100644
+--- a/content/posts/questions-to-ask-carbon-fiber-supplier.md
++++ b/content/posts/questions-to-ask-carbon-fiber-supplier.md
+@@ -5,7 +5,7 @@ keywords: ["questions to ask carbon fiber supplier", "carbon fiber supplier veri
+ date: 2026-10-13
+ draft: false
+ cover:
+-  image: "/automotive-carbon-fiber-guide/images/posts/carbon-fiber-supplier-cover.jpg"
++  image: "images/posts/carbon-fiber-supplier-cover.jpg"
+   alt: "Exterior of a multistory building with yellow facade panels"
+ lastmod: 2026-12-07
+ relatedGuides: ["how-to-find-a-reliable-automotive-carbon-fiber-manufacturer", "how-to-choose-a-carbon-fiber-parts-supplier", "how-to-source-automotive-parts-from-china"]
+diff --git a/content/posts/selling-carbon-fiber-amazon-aces-fitment.md b/content/posts/selling-carbon-fiber-amazon-aces-fitment.md
+index c5faad1..e2a4dc2 100644
+--- a/content/posts/selling-carbon-fiber-amazon-aces-fitment.md
++++ b/content/posts/selling-carbon-fiber-amazon-aces-fitment.md
+@@ -5,7 +5,7 @@ keywords: ["Amazon ACES fitment", "Amazon automotive fitment data", "Amazon auto
+ date: 2026-10-15
+ draft: false
+ cover:
+-  image: "/automotive-carbon-fiber-guide/images/posts/amazon-aces-fitment-cover.jpg"
++  image: "images/posts/amazon-aces-fitment-cover.jpg"
+   alt: "White BMW sedan driving on a road"
+ lastmod: 2026-12-07
+ relatedGuides: ["how-automotive-carbon-fiber-fitment-is-tested", "how-to-choose-products-automotive-ecommerce-store", "how-to-start-carbon-fiber-automotive-parts-business"]
+diff --git a/hugo.yaml b/hugo.yaml
+index a5e6d1f..4b95193 100644
+--- a/hugo.yaml
++++ b/hugo.yaml
+@@ -1,4 +1,4 @@
+-baseURL: "https://ccf-carbon.github.io/automotive-carbon-fiber-guide/"
++baseURL: "https://ccf-carbon.github.io/"
+ title: "Automotive Carbon Fiber Knowledge Hub | CCF"
+ 
+ theme: "PaperMod"
+diff --git a/scripts/check_site.py b/scripts/check_site.py
+index abf14de..f8ac09c 100644
+--- a/scripts/check_site.py
++++ b/scripts/check_site.py
+@@ -12,8 +12,6 @@ import sys
+ import xml.etree.ElementTree as ET
+ import argparse
+ 
+-BASE = 'https://ccf-carbon.github.io/automotive-carbon-fiber-guide/'
+-PREFIX = urlsplit(BASE).path
+ LEGACY_HOST = 'chuichuifeng-carbon.github.io'
+ REPRINTS = {
+     f'posts/{slug}/index.html': f'https://ccfrp.com/{slug}/'
+@@ -25,9 +23,12 @@ REPRINTS = {
+ }
+ arguments = argparse.ArgumentParser()
+ arguments.add_argument('public')
++arguments.add_argument('--base-url', default='https://ccf-carbon.github.io/')
+ arguments.add_argument('--topics', type=Path, default=Path(__file__).resolve().parents[1] / 'data/buyer_topics.json')
+ arguments.add_argument('--content-dir', type=Path, default=Path(__file__).resolve().parents[1] / 'content')
+ options = arguments.parse_args()
++BASE = options.base_url.rstrip('/') + '/'
++PREFIX = urlsplit(BASE).path
+ ROOT = Path(options.public).resolve()
+ errors = []
+ 
