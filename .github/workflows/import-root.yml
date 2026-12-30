@@ -24,7 +24,7 @@ jobs:
           git restore --source="$old" --staged --worktree -- .
           git restore --source=HEAD --staged --worktree -- .github/workflows/import-root.yml
           git apply --index "$RUNNER_TEMP/migration.patch"
-          git diff --cached --check
+          git diff --cached --check "$old"
           python3 scripts/check_public_safety.py
           git commit -m "Move CCF Knowledge Hub to the GitHub Pages root URL"
           git push origin HEAD:main
