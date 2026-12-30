@@ -1,0 +1,98 @@
+# ============================================================
+# Hugo build output and generated resources
+# ============================================================
+/public/
+/resources/
+.hugo_build.lock
+
+# ============================================================
+# Local development and AI assistant tools
+# ============================================================
+/.trae/
+/.workbuddy/
+/.codex/
+/.agents/
+/.vscode/
+/.idea/
+
+# ============================================================
+# Local planning and confidential business documents
+# ============================================================
+/docs/
+/reports/
+site-analysis/
+reports/
+internal/
+private/
+private-drafts/
+screenshots/
+/.screenshots/
+.screenshots/
+.tmp/
+tmp/
+release-checks/
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.docx
+*.zip
+*.7z
+*.tar
+*.gz
+*audit*.json
+*audit*.md
+
+# ============================================================
+# Environment variables and credentials
+# ============================================================
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.kdbx
+.aws/
+.ssh/
+.gnupg/
+.npmrc
+.netrc
+.git-credentials
+.gitconfig
+credentials.json
+secrets.json
+release-plan.json
+service-account*.json
+
+# ============================================================
+# Dependencies and cache
+# ============================================================
+/node_modules/
+/.cache/
+/.wrangler/
+__pycache__/
+*.pyc
+
+# ============================================================
+# Logs and temporary files
+# ============================================================
+*.log
+*.tmp
+*.bak
+*.swp
+*.orig
+*.rej
+*.sqlite
+*.sqlite3
+*.sql
+
+# ============================================================
+# Operating system files
+# ============================================================
+.DS_Store
+Thumbs.db
+Desktop.ini

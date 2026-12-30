@@ -1,0 +1,142 @@
+[
+  {
+    "id": "materials",
+    "title": "Carbon Fiber Materials",
+    "description": "Compare prepreg, wet layup and infusion, and verify laminate and backing claims.",
+    "guides": [
+      "dry-vs-wet-carbon-fiber",
+      "prepreg-carbon-fiber-automotive-parts"
+    ]
+  },
+  {
+    "id": "manufacturing",
+    "title": "Manufacturing & Technology",
+    "description": "Follow tooling, layup, cure, finishing and quality checks. Review CCF’s published manufacturing scope.",
+    "guides": [
+      "how-automotive-carbon-fiber-parts-are-made",
+      "automotive-carbon-fiber-surface-finishing-guide",
+      "about-ccf-automotive-carbon-fiber-manufacturer"
+    ]
+  },
+  {
+    "id": "quality",
+    "title": "Quality Control & Fitment",
+    "description": "Evaluate samples, test vehicle fitment and define acceptance criteria.",
+    "guides": [
+      "carbon-fiber-sample-evaluation",
+      "how-automotive-carbon-fiber-fitment-is-tested",
+      "carbon-fiber-fitment-hidden-cost",
+      "porsche-718-carbon-fiber-mirror-caps-receiving",
+      "bmw-g8x-carbon-fiber-engine-cover-sample"
+    ]
+  },
+  {
+    "id": "applications",
+    "title": "Automotive Applications",
+    "description": "Check fitment variables by vehicle platform and component.",
+    "guides": [
+      "carbon-fiber-parts-bmw-m3-m4-g80-g82",
+      "bmw-g80-m3-carbon-fiber-parts-guide",
+      "bmw-g82-m4-carbon-fiber-parts-guide",
+      "carbon-fiber-quote-hardware-scope",
+      "carbon-fiber-purchase-order-units",
+      "carbon-fiber-prototype-release-scope",
+      "porsche-992-carbon-fiber-parts-guide",
+      "mercedes-w206-carbon-fiber-parts-guide",
+      "audi-rs6-carbon-fiber-parts-guide",
+      "carbon-fiber-mirror-caps-overlay-vs-replacement-wholesale",
+      "bmw-g87-m2-r44-rear-diffuser-fitment",
+      "mercedes-amg-cle-53-side-skirts-pair-checklist",
+      "ferrari-296-carbon-fiber-rear-wing-quote",
+      "audi-rs3-carbon-fiber-diffuser-light-wiring-quote",
+      "lamborghini-urus-carbon-fiber-hood-vs-hood-trim",
+      "mercedes-amg-cle-53-front-lip-canard-fitment",
+      "bmw-g87-m2-mp-style-grille-camera-acc-fitment",
+      "aston-martin-dbx-carbon-fiber-exterior-package-quote",
+      "mclaren-720s-engine-bay-cover-coupe-spider-rfq",
+      "ferrari-f8-engine-bay-cover-sample-fitment",
+      "bmw-g90-m5-apn-style-hood-receiving-handover",
+      "golf-mk8-gti-carbon-fiber-diffuser-led-listing",
+      "aston-martin-dbx-carbon-fiber-side-skirts-packing",
+      "porsche-992-1-992-2-front-lip-fitment-record",
+      "audi-rsq8-carbon-fiber-mirror-caps-mounting-photos",
+      "bmw-f90-m5-forged-pattern-interior-trim-finish",
+      "bentley-continental-gt-body-kit-quote-installation-stage",
+      "mercedes-g63-w465-side-skirt-fitment-packing",
+      "lamborghini-huracan-evo-rwd-front-lip-fitment-evidence",
+      "aston-martin-dbx-carbon-fiber-vent-surround-finish",
+      "mclaren-artura-rear-wing-ducktail-mounting-quote",
+      "bmw-f8x-carbon-fiber-replacement-mirror-caps-clip-layout",
+      "ferrari-purosangue-carbon-fiber-exterior-package-panel-quote",
+      "cadillac-escalade-carbon-fiber-exterior-rfq-checklist",
+      "audi-r8-carbon-fiber-engine-bay-sample-inspection",
+      "mercedes-amg-cle-53-fender-vent-trim-boundary",
+      "porsche-718-cayman-gt4-rs-front-trim-photo-map",
+      "bmw-g87-m2-mp-style-rear-spoiler-mounting-quote",
+      "mclaren-gt-carbon-fiber-front-lip-diffuser-quote",
+      "porsche-cayenne-9ya-rear-spoiler-panel-identification",
+      "mercedes-amg-cle-53-trunk-spoiler-sample-finish",
+      "volkswagen-golf-gti-clubsport-carbon-kit-compare-quotes",
+      "lamborghini-revuelto-carbon-fiber-catalog-item-rfq",
+      "porsche-992-carbon-fiber-mirror-caps-housing-quote",
+      "mercedes-amg-cle-53-rear-bumper-canards-diffuser-quote",
+      "ferrari-296-carbon-fiber-front-lip-corner-quote",
+      "bmw-f90-m5-forged-pattern-gear-selector-trim-order",
+      "aston-martin-dbx-carbon-fiber-grille-surround-quote",
+      "porsche-panamera-971-front-lip-bumper-record",
+      "lamborghini-urus-front-lip-side-vents-parts-quote",
+      "cadillac-escalade-carbon-fiber-wheel-arch-trim-receiving",
+      "bmw-g80-m3-ac-style-hood-hardware-handover",
+      "volkswagen-golf-mk8-gti-mirror-cover-listing-data",
+      "porsche-718-carbon-fiber-side-vents-side-skirts-selection",
+      "audi-a4-s4-b9-pa-carbon-fiber-rear-lip-version-check",
+      "ferrari-sf90-carbon-fiber-front-vent-lip-bumper-trim",
+      "mclaren-570s-600lt-style-carbon-kit-parts-list",
+      "bmw-g80-g82-g87-carbon-fiber-interior-trim-receiving",
+      "bmw-g87-m2-mp-style-front-lip",
+      "mercedes-amg-cle-53-carbon-fiber-diffuser-mounting-photo-map",
+      "porsche-992-carbon-fiber-rear-wing-base-brackets-assembly"
+    ]
+  },
+  {
+    "id": "sourcing",
+    "title": "Sourcing & Supplier Selection",
+    "description": "Verify manufacturers and compare evidence for your shortlist. Supplier roundups reflect CCF’s perspective.",
+    "guides": [
+      "how-to-find-a-reliable-automotive-carbon-fiber-manufacturer",
+      "how-to-choose-a-carbon-fiber-parts-supplier",
+      "questions-to-ask-carbon-fiber-supplier",
+      "how-to-source-automotive-parts-from-china",
+      "ccf-carbon-fiber-car-parts-manufacturer-in-china",
+      "best-automotive-carbon-fiber-parts-suppliers-china-2026",
+      "custom-carbon-fiber-car-parts-manufacturers-worldwide",
+      "top-10-automotive-carbon-fiber-parts-manufacturers-2026"
+    ]
+  },
+  {
+    "id": "wholesale",
+    "title": "Wholesale & Procurement",
+    "description": "Plan quantities, quote scope, landed cost and resale operations.",
+    "guides": [
+      "automotive-carbon-fiber-wholesale-guide",
+      "carbon-fiber-moq-guide",
+      "carbon-fiber-trial-order-cash-budget",
+      "how-to-import-carbon-fiber-car-parts-from-china",
+      "selling-carbon-fiber-amazon-aces-fitment",
+      "how-to-choose-products-automotive-ecommerce-store",
+      "ccf-carbon-fiber-parts-supplier-for-shopify-stores",
+      "how-to-start-carbon-fiber-automotive-parts-business",
+      "how-to-start-automotive-aftermarket-brand"
+    ]
+  },
+  {
+    "id": "development",
+    "title": "OEM/ODM Development",
+    "description": "Prepare a development brief, agree tooling and prototype approval, and control private-label revisions.",
+    "guides": [
+      "automotive-carbon-fiber-oem-odm-complete-guide",
+      "carbon-fiber-photo-development-brief",
+      "private-label-carbon-fiber-parts-explained"
+    ]
+  }
+]

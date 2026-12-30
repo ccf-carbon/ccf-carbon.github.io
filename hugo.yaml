@@ -1,0 +1,87 @@
+baseURL: "https://ccf-carbon.github.io/"
+title: "Automotive Carbon Fiber Knowledge Hub | CCF"
+
+theme: "PaperMod"
+
+enableRobotsTXT: true
+buildFuture: false
+
+pagination:
+  pagerSize: 10
+
+defaultContentLanguage: en
+
+languages:
+  en:
+    languageName: "English"
+    languageCode: "en-us"
+    weight: 1
+
+params:
+  env: production
+
+  author: "CCF"
+
+  description: "CCF's knowledge hub for automotive carbon fiber materials, manufacturing, fitment and B2B procurement, with practical guides for wholesale and OEM/ODM buyers."
+  shareImage: "images/posts/carbon-fiber-weave-closeup.jpg"
+
+  label:
+    text: "CCF Knowledge Hub"
+
+  assets:
+    favicon: "favicon.svg"
+
+  defaultTheme: light
+  disableThemeToggle: false
+
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  TocOpen: true
+
+  profileMode:
+    enabled: true
+    title: "Automotive Carbon Fiber Knowledge Hub"
+    subtitle: "Explore materials, manufacturing and fitment. Use CCF's buying guides to plan procurement and OEM/ODM projects for aftermarket brands, wholesalers, distributors, importers and performance shops."
+
+menu:
+  main:
+    - identifier: home
+      name: "Home"
+      pageRef: "/"
+      weight: 5
+    - identifier: guides
+      name: "Technical Guides"
+      pageRef: "/posts"
+      weight: 10
+
+    - identifier: sourcing
+      name: "Sourcing"
+      pageRef: "/sourcing"
+      weight: 30
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+    - LLMSTXT
+
+outputFormats:
+  LLMSTXT:
+    mediaType: "text/plain"
+    baseName: "llms"
+    isPlainText: true
+    notAlternative: true
+
+caches:
+  images:
+    dir: ":cacheDir/images"
